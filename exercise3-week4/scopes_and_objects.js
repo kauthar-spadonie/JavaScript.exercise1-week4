@@ -31,13 +31,14 @@ function Student(firstName, lastName, age, course) {
   this.lastName = Spadonie;
   this.age = 25;
   this.course = Coding;
-  return Hi, 'I'm ${this.firstName} (${this.age}),  ${this.course}'.
-}
+  return Hi, `I'm ${this.firstName} (${this.age}),  ${this.course}`.
+} 
+const student1 = new Student("Thabo", "Mokoena", 20, "Web Development");
 
 
 
 // TODO: Create several student instances
-const student1 = new Student("Thabo", "Mokoena", 20, "Web Development");
+
 const student2 = new Student("Chloe", "van der Merwe", 22, "Data Science");
 const student3 = new Student("Liam", "Naidoo", 19, "Cybersecurity");
 
@@ -59,4 +60,4 @@ const course = {
 
 console.log(course.title);           
 console.log(course.campus.city);     
-console.log(course.instructor.name);
+ 
